@@ -1,0 +1,23 @@
+# Python / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build / Release artifacts
+*.zip
+
+# Env / Secrets
+.env
+.env.*
+!.env.example
